@@ -28,7 +28,7 @@ jobs:
       continue: ${{ steps.continue.outputs.result }}
     steps:
       - name: Get repo languages
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         id: lang
         with:
           script: |
@@ -94,7 +94,7 @@ jobs:
             return matrix
 
       - name: Continue
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         id: continue
         with:
           script: |
@@ -142,7 +142,7 @@ jobs:
           remove-docker-images: 'true'
 
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           submodules: recursive
 
